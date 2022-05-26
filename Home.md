@@ -1,1 +1,37 @@
-_**SAL**_
+# SAL
+### Bienvenido a SAL, el juego del momento.
+Utilice su habilidad e intuición para lograr SALir.
+ 
+Al abrir el programa, podrá observar el menú de inicio y se desplegarán tres opciones:
+
+![](https://github.com/aigora/twQ103_2122-sal/blob/master/imagenes/menuinicio.jpg)
+
+1. Registrarse.
+Si es nuevo en esta experiencia, cree un nuevo usuario con su correo electrónico y contraseña. Sus datos como nuevo usuario, se guardarán en un fichero llamado "exitj.txt"
+
+2. Iniciar sesión.
+Si no es la primera vez que juega con nosotros, puede iniciar sesión en una cuenta existente. Consultaremos nuestro fichero "exitj.txt" para comprobar la existencia de su cuenta, si coinciden los datos, podrá comenzar a jugar. En caso contrario, se le denegará el paso y volverá al menú de inicio.
+
+3. Salir del juego.
+
+Comienza el juego.
+Puede elegir entre jugar solo o en equipo.
+También puede medir su valentía en diferentes niveles de dificultad, desde el Fácil hasta el Difícil.
+
+
+
+
+
+
+Cada nivel está programado mediante una función void, que invocaremos en el main.
+
+![](https://github.com/aigora/twQ103_2122-sal/blob/master/imagenes/funciones.jpg)
+
+En el nivel Fácil poseerá 5 vidas, mientras que si aumenta la dificultad las oportunidades se reducen a 3.
+
+![](https://github.com/aigora/twQ103_2122-sal/blob/master/imagenes/niveles.jpg)
+
+
+Si consigue sobreponerse a nuestras pruebas, podrá regresar al menú de inicio, sino permanecerá aquí para siempre.
+
+
